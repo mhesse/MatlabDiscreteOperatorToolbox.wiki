@@ -1,4 +1,7 @@
 Here is a list of contributions that have used the Matlab Discrete Operator Toolbox:
+* Carnahan, Vance, Hesse, Journaux, Sotin (2022) Dynamics of mixed clathrate-ice shells on icy ocean worlds, in press Geophys. Res. Lett., doi:10.1029/2021GL097602
+
+* Hesse, Jordan, Vance, Oza (2022) Downward oxidant transport through Europa’s ice shell by density-driven brine percolation, Geophys. Res. Lett., 49(5), e2021GL095416, doi:10.1029/2021GL095416
 
 * Lukas, Dygert, Ren, Hesse, Miller, McSween (2020) Evidence for early fragmentation-reassembly of ordinary chondrite (H, L, and LL) parent bodies from REE-in-two-pyroxene thermometry, Geochim. Cosmochim. Acta, 290(1), 366-390, [https://doi.org/10.1016/j.gca.2020.09.010](https://doi.org/10.1016/j.gca.2020.09.010)
 
